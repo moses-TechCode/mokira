@@ -1,0 +1,11 @@
+{
+  "name": "mokira-repo", "private": true, "type": "module",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "dev": "APP=examples/offline vite", "build": "vite build", "quiz": "APP=examples/quiz vite",
+    "build:quiz": "APP=examples/quiz vite build", "offline": "APP=examples/offline vite build && APP=examples/offline vite preview --host",
+    "build:offline": "APP=examples/offline vite build", "build:single": "npm run build:offline && node scripts/single-file.js",
+    "test": "vitest run", "test:e2e": "python3 tests/e2e.py"
+  },
+  "devDependencies": { "vite": "^6.0.0", "vitest": "^3.0.0", "jsdom": "^25.0.0" }
+}
