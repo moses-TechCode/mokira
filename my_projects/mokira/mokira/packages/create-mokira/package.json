@@ -1,0 +1,23 @@
+{
+  "name": "create-mokira",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Create a new Mokira app",
+  "bin": {
+    "create-mokira": "bin/create.js"
+  },
+  "files": [
+    "bin",
+    "templates",
+    "README.md",
+    "LICENSE"
+  ],
+  "mokira": {
+    "engine": "mokira",
+    "version": "0.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
