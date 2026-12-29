@@ -21,12 +21,18 @@ function Header({ docsPage, menu, onMenu, onSearch }) {
                     ☰
                 </button>
             )}
-           <a className="brand" href="#/">
+            <a className="brand" href="#/">
     <img
-        src={`${import.meta.env.BASE_URL}favicon.svg`}
-        alt="Mokira"
-        className="brand-logo"
-    />
+    src={`${import.meta.env.BASE_URL}favicon.svg`}
+    alt="Mokira"
+    className="brand-logo"
+    style={{
+        width: "32px",
+        height: "32px",
+        objectFit: "contain",
+        flexShrink: 0
+    }}
+/>
     Mokira
 </a>
             <a href="#/docs/introduction">Docs</a>
