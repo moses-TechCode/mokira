@@ -1,5 +1,4 @@
-import Home from './pages/Home';
-
-export default function App() {
-  return <Home />;
+function App() {
+    return(<></>)
 }
+export default App

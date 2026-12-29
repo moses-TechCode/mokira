@@ -1,0 +1,14 @@
+{
+  "name": "mokira-docs",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "lite dev",
+    "build": "lite build",
+    "preview": "lite preview"
+  },
+  "dependencies": {
+    "mokira": "file:vendor/mokira-0.1.0.tgz"
+  }
+}
