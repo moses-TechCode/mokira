@@ -21,23 +21,14 @@ function Header({ docsPage, menu, onMenu, onSearch }) {
                     ☰
                 </button>
             )}
-            <a className="brand" href="#/">
-                <svg
-                    width="28"
-                    height="28"
-                    viewBox="0 0 32 32"
-                    aria-hidden="true"
-                >
-                    <rect width="32" height="32" rx="8" fill="#7c3aed" />
-                    <path
-                        d="M7 23V9l9 9 9-9v14"
-                        fill="none"
-                        stroke="#fff"
-                        stroke-width="3"
-                    />
-                </svg>
-                Mokira
-            </a>
+           <a className="brand" href="#/">
+    <img
+        src={`${import.meta.env.BASE_URL}favicon.svg`}
+        alt="Mokira"
+        className="brand-logo"
+    />
+    Mokira
+</a>
             <a href="#/docs/introduction">Docs</a>
             <a href="#/examples">Examples</a>
             <button className="search" onClick={onSearch} aria-label="Search">
